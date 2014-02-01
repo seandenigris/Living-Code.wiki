@@ -1,2 +1,2 @@
 * Traditional static presentations confuse users because the system goes from state A to state B without a clue to how they connect
-* Cartoons dynamically show objects growing, shrinking, blurring when they move, etc
+* Cartoons dynamically provide transition and feedback - show objects growing, shrinking, blurring when they move, etc
