@@ -8,5 +8,5 @@ Rehearsal World [2]
 
 ThingLab [2]
 
-[1] [[Animation: From Cartoons to the User Interface|Animation: From Cartoons to the User Interface]]
-[2] History of Self
+1. [[Animation: From Cartoons to the User Interface|Animation: From Cartoons to the User Interface]]
+2. History of Self
