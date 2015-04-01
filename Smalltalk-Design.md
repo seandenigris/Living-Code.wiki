@@ -1,0 +1,19 @@
+## Convenience methods
+A very common pattern in smalltalk
+
+### Intent
+Make complex messages easier to send by providing nested degenerate methods which each supply more default values for the arguments.
+
+### Implementation
+```
+doSomething: arg1
+  ^ self doSomething: arg1 ifA: nil
+
+doSomething: arg1 ifA: arg2
+  ^ self doSomething: arg1 ifA: arg2 ifB: nil
+```
+
+### Consequences
+1. Complex messages are made easier to set up
+2. Argument defaults are made explicit
+3. The object becomes harder to understand as it's interface explodes
