@@ -2,7 +2,7 @@
 A very common pattern in smalltalk
 
 ### Intent
-Make complex messages easier to send by providing nested degenerate methods which each supply more default values for the arguments.
+Make complex messages easier to send by providing [nested](http://en.wikipedia.org/wiki/Matryoshka_doll) degenerate methods which each supply more default values for the arguments.
 
 ### Implementation
 ```
